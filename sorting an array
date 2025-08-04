@@ -1,0 +1,21 @@
+spisok = []
+def sort_spisok(spisok):
+    unique_spisok = list(set(spisok))
+    
+    po_vosrastaniy = sorted(unique_spisok)
+    
+    po_ybivaniy = sorted(unique_spisok, reverse=True)
+    
+    return po_vosrastaniy, po_ybivaniy
+    
+while True:
+    vvod = input("введите числа для сортировки, введите stop,чтобы закончить: ") 
+    if vvod == "stop":
+        break
+    else:
+        spisok.append(vvod)   
+    
+po_vosrastaniy, po_ybivaniy = sort_spisok(spisok)
+
+print("Сортировка по возрастанию:", po_vosrastaniy)
+print("Сортировка по убыванию:", po_ybivaniy)
