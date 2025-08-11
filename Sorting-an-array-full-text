@@ -1,0 +1,15 @@
+def remove_duplicates(text):
+    words = text.split()
+    seen = set()
+    result = []
+
+    for word in words:
+        if word not in seen:
+            seen.add(word)
+            result.append(word)
+
+    return ' '.join(result)
+
+input_text = input("Введите текст: ")
+output_text = remove_duplicates(input_text)
+print("Отредактированный текст:", output_text)
